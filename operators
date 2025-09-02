@@ -1,0 +1,22 @@
+#and    variantes iguales = true       variantes diferentes = false
+
+resultado = True & True
+resultado2 = False & True
+resultado3 = True & True
+resultado4 = False & False
+
+#or     todas las variantes seran True exepto False | False 
+
+
+resultado5 = True | False
+resultado6 = False | True
+resultado7 = True | False
+resultado8 = False | False
+
+
+#not     lo contrario
+
+resultado9 = not 1000 >  40
+resultado10 = not 542 < 390
+
+print(resultado)
